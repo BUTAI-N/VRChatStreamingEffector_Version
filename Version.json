@@ -1,20 +1,20 @@
 {
-  "version": "0.2.16",
-  "released_on": "2026-12-01",
-  "updated_at": "2026-12-01T07:17:42+09:00",
+  "version": "0.2.17",
+  "released_on": "2026-12-04",
+  "updated_at": "2026-12-04T18:06:42+09:00",
   "patch_notes": [
-    "[0.2.16] サウンドタブの「1. BGM（デフォルト）」に「曲ごとの大きさの差を自動でそろえる」を足しました。曲は書き出しの設定によって、最大の値が同じでも平均の大きさが倍ほど違うことがあり、BGM の音量を 1〜2% にしても大きく聞こえる曲がありました。オンにすると、bgm フォルダの曲の大きさを裏で少しずつ測り、大きい曲を下げて、同じ大きさ（放送の基準の -23 LUFS）にそろえます。小さい曲は上げません。最初はオフです。オンにすると全体に小さくなるので、BGM の音量を合わせ直してください。",
-    "[0.2.16] サウンドタブの「曲と効果音のフォルダ」の BGM の一覧に「補正」の欄と「選んだ曲の音量（微調整）」を足しました。一覧で選んだ曲だけの音量を 1〜100% で決められます。自動の補正のあとに掛け、BGM（デフォルト）・切り替え条件の曲・演出中のBGM・試聴の全部に効きます。",
-    "[0.2.16] リスナーノートの呼び名の下に「誕生日」の欄を足しました。月/日で入れて「誕生日を保存」を押します（年は入れません）。手で入れた誕生日だけが確定です。AI の要約がコメントから推定した誕生日は「AI推定」として灰色で別に出し、欄には入れません（前のバージョンで要約した人は、次の「AI で要約」で要約し直します）。絞り込みに「誕生日（昨日〜明日）」を足しました。",
-    "[0.2.16] アプリを起動したとき、リスナーノートで誕生日を入れた人のうち、今日・昨日・明日が誕生日の人がいれば、「リスナーの誕生日」の小さなウインドウで知らせるようにしました。名前をクリックすると、その人のリスナーノートを開きます。AI推定の誕生日は知らせません。誕生日はこのパソコンの中にだけ残し、外へは送りません。",
-    "[0.2.16] ギフト名の日本語表記の表を TikTok の最新の一覧に合わせました（29 件増・一覧から無くなった 8 件を外しました）。ギフト画像を 31 件同梱に足しました。"
+    "[0.2.17] アプリのフォルダの直下を、VRChatStreamingEffector.exe とフォルダだけにしました（exe を見つけやすくするため）。設定（config.json）・ギフト一覧・接続履歴・リスナーの表示設定・ボードの記録・リスナーノート・BGM の大きさの控えのファイルは、直下の「data」フォルダに入ります。前のバージョンから更新したときは、最初の起動で自動で移すので、設定と記録はそのまま使えます。ログ・音声・動画・画像などのフォルダは今までどおり直下です。自動アップデートで一時的にできる前のバージョンの exe も、update フォルダに置きます。",
+    "[0.2.17] アシストウインドウの入室とスーパーファン入室の見出しに、その人と前に交流した日が何日前かを「3日前」のように出すようにしました（前回来てくれたかと、いつ頃かを思い出せるように）。リスナーノートの記録（コメント・ギフト・フォロー・シェアなどがあった日）で数え、入室だけの日と今日の分は数えません。記録に無い人・テスト接続・何人かをまとめたあいさつには出ません。",
+    "[0.2.17] 設定タブに「配信開始時にDiscordを終了する」を足しました。「配信に接続したら、Discord を終了する」をオンにすると、配信につながったときに、パソコンの Discord を自動で終了します（切り忘れを防ぐため）。Discord の［×］はタスクトレイに隠れるだけなので、閉じても残るときは、タスクマネージャーの「タスクの終了」と同じ方法で終了します。通話中なら通話も切れます。1 回の配信でつながったときの 1 回だけで、途中で切れてつなぎ直したときとテスト接続では終了しません。最初はオフです。",
+    "[0.2.17] 接続タブに「接続設定」を作りました。配信者IDの下に、「Discord通知」「配信実績の送信」「VR配信時にウインドウの縮小」「配信開始時にDiscordを終了」がいま有効か無効かを一覧で出します（● が緑なら有効、灰色なら無効です。変えるのは設定タブです）。「スーパーファン限定配信へは接続できません」の注意は一覧の下へ移し、接続のボタンの下の配信BGMの1行はなくしました（配信BGMの状態はウインドウの上部に出ています）。設定タブの「VR配信時にVRChatのウインドウを縮小して最適化を行う」の説明を短くしました。",
+    "[0.2.17] ギフト名の日本語表記の表を TikTok の最新の一覧に合わせました（30 件増・一覧から無くなった 11 件を外しました。英語のままだった 2 件に日本語の名前が付きました）。ギフト画像を 31 件同梱に足しました。"
   ],
   "message": "",
   "file": {
-    "name": "VRChatStreamingEffector-0.2.16.exe",
-    "size": 63430126,
-    "sha256": "dafc4a0bcff5d021796ea43eb34dfb030f6f02f493417091de3b1e411cc42692",
-    "signature": "QzNvJQ03WWO/OLlGNWyqNx33NL8pzwVhudsbWo8ZhEWl+B32HyQOXVowSHhAf4u8xVJ9cMajMNRudaNspkiAE6Cnf14KbUv+Ehts4FC/PmGZY6AebzZ4xJxuXxFr8yDxpQZkAqdtjflFoutK2pO29IICQr4/pplTQ8pdsj00ogQYMcr/xQc+qHvnJddo9WuVogdentafpjM7cbG4ZzN1mcwy2xrBFY4uxNiDz5GAibsd4Mls0NH7fXdOllpr356pCGnJ215IMY8x6HlNiC+y75POHqaPQu+VGDZob476mWfvH85OTGPTXpzeq3+/b4AJvBw4s3Y9s9bvlLywItFSQLepa3/c7LE4ftxCm9ulebzUn63mlACtKKG7SKAvlvaxqvKpgrLH7zvAUVaywnclpjKau8Vs8+XgDGpriwdk30iT0nJoJhjL+F/WsU6wOgd5Plq094uV5hYNbLc5zBUBTzCUnSJwLvLV+U63AcxV2ipfYrzcTLfgXwkEgkjnJXcw",
+    "name": "VRChatStreamingEffector-0.2.17.exe",
+    "size": 64427221,
+    "sha256": "4b14d864ff5fcd16d02f351db8039af3c77bc0a17911ea34c8aebab95b6d138e",
+    "signature": "jlYWdOAaVfR3fVeM3fmuTnAb1eVt2e/YNTK9k1KqNaDZ4LF06lga66T82sNACzV5MFMBZ3LRnax85Ea8640fmIN9i5FYIq65JdbKCvd+IRo5CA1myW2AIAN3aIyRn2p9w43Y4NyD8wmIvbljVIslfsqs/NF+AgKF1NnclKbFsY5dK7azhhRZQl2IXwt9nfBX8Z5CgszVL9Hj/RrFJB1yYKzZixOmIx0J9zC77e5fqyL0v2AAi4dWN80w7q6QVWBfQ6kjrQhXQuRdbBsEcpPAGAdhuKey52BePwK634Y6f/Hu8waWFf/oVcRsnefED30wlzY61uD6fnpEzC8Cbr0fIMFOhPlf6V+2oE8veNUk9L9AwxaDTPrpsxK1FBcXax99sBg2qGoQMG7y7npgK+5aaK+baoO5R1ZM/PQSfKBibyI9RfuQlooszxzg74ZTeEl8GMM6n7XhaVwAKjBUOZ0C2DfIfE7yuN6fS5+iaQmaXMcd33jptUXJk+sy8aIqm1mS",
     "key_id": "2026a"
   }
 }
