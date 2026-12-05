@@ -1,20 +1,21 @@
 {
-  "version": "0.2.17",
-  "released_on": "2026-12-04",
-  "updated_at": "2026-12-04T18:06:42+09:00",
+  "version": "0.2.18",
+  "released_on": "2026-12-06",
+  "updated_at": "2026-12-06T04:32:30+09:00",
   "patch_notes": [
-    "[0.2.17] アプリのフォルダの直下を、VRChatStreamingEffector.exe とフォルダだけにしました（exe を見つけやすくするため）。設定（config.json）・ギフト一覧・接続履歴・リスナーの表示設定・ボードの記録・リスナーノート・BGM の大きさの控えのファイルは、直下の「data」フォルダに入ります。前のバージョンから更新したときは、最初の起動で自動で移すので、設定と記録はそのまま使えます。ログ・音声・動画・画像などのフォルダは今までどおり直下です。自動アップデートで一時的にできる前のバージョンの exe も、update フォルダに置きます。",
-    "[0.2.17] アシストウインドウの入室とスーパーファン入室の見出しに、その人と前に交流した日が何日前かを「3日前」のように出すようにしました（前回来てくれたかと、いつ頃かを思い出せるように）。リスナーノートの記録（コメント・ギフト・フォロー・シェアなどがあった日）で数え、入室だけの日と今日の分は数えません。記録に無い人・テスト接続・何人かをまとめたあいさつには出ません。",
-    "[0.2.17] 設定タブに「配信開始時にDiscordを終了する」を足しました。「配信に接続したら、Discord を終了する」をオンにすると、配信につながったときに、パソコンの Discord を自動で終了します（切り忘れを防ぐため）。Discord の［×］はタスクトレイに隠れるだけなので、閉じても残るときは、タスクマネージャーの「タスクの終了」と同じ方法で終了します。通話中なら通話も切れます。1 回の配信でつながったときの 1 回だけで、途中で切れてつなぎ直したときとテスト接続では終了しません。最初はオフです。",
-    "[0.2.17] 接続タブに「接続設定」を作りました。配信者IDの下に、「Discord通知」「配信実績の送信」「VR配信時にウインドウの縮小」「配信開始時にDiscordを終了」がいま有効か無効かを一覧で出します（● が緑なら有効、灰色なら無効です。変えるのは設定タブです）。「スーパーファン限定配信へは接続できません」の注意は一覧の下へ移し、接続のボタンの下の配信BGMの1行はなくしました（配信BGMの状態はウインドウの上部に出ています）。設定タブの「VR配信時にVRChatのウインドウを縮小して最適化を行う」の説明を短くしました。",
-    "[0.2.17] ギフト名の日本語表記の表を TikTok の最新の一覧に合わせました（30 件増・一覧から無くなった 11 件を外しました。英語のままだった 2 件に日本語の名前が付きました）。ギフト画像を 31 件同梱に足しました。"
+    "[0.2.18] アシストウインドウで、一度出した指示がもう一度出ることがあったのを直しました。ギフトなどが割り込んで途中で替わった指示は、出し直さずに「前回の指示」に残します。同じ人の同じコメント・フォロー・入室などは、出してから 5 分のあいだ、もう一度は出しません（同じ配信につなぎ直したあとも同じです）。ギフトのお礼は、新しくギフトが届けば、また出します。",
+    "[0.2.18] 説明書タブと説明書のウインドウで、ページを開く・替えるたびに 0.5〜1 秒ほど止まっていたのを直しました（文を折り返す所を探すときに、文字の幅を測る回数を減らしました）。初めて説明書タブを開くときも速くなります。折り返し方は今までと同じです。",
+    "[0.2.18] アシストタブの「リスナーの表示設定」の編集の窓で、一覧をスクロールしたときの引っかかりを減らしました（名前を「…」で切る場所を決めるときに、文字の幅を測る回数を減らしました。切る場所は今までと同じです）。配信中にリスナーノートの窓を開いているときの、30 秒ごとの一覧の読み直しも軽くしました（記録を書いた人だけを読み直します）。ノートの窓の「さがす」と並べ替えも少し速くなります。",
+    "[0.2.18] 接続タブを整理しました。「配信状態を確認」のボタンをなくしました（配信中かどうかは、自動接続モードが自動で確かめます）。「切断」のボタンを「接続開始」の半分の幅にして、2 つのあいだを空けました。「接続設定」を枠で囲み、欄の上の「配信者ID（ライバーID）」を「配信者のID」に変えて、白く少し大きい文字にしました。",
+    "[0.2.18] アシストウインドウで、アプリに画像の無いギフト（新しく増えたギフト・コミュニティギフトなど）が箱のアイコンになっていたのを直しました。届いたときに TikTok から画像を取り込み、取り込めると画像に替わります。配信画面のギフトの画像も、次に届いたときから出ます。",
+    "[0.2.18] ギフト名の日本語表記の表を TikTok の最新の一覧に合わせました（6 件増）。ギフト画像を 4 件同梱に足しました。"
   ],
   "message": "",
   "file": {
-    "name": "VRChatStreamingEffector-0.2.17.exe",
-    "size": 64427221,
-    "sha256": "4b14d864ff5fcd16d02f351db8039af3c77bc0a17911ea34c8aebab95b6d138e",
-    "signature": "jlYWdOAaVfR3fVeM3fmuTnAb1eVt2e/YNTK9k1KqNaDZ4LF06lga66T82sNACzV5MFMBZ3LRnax85Ea8640fmIN9i5FYIq65JdbKCvd+IRo5CA1myW2AIAN3aIyRn2p9w43Y4NyD8wmIvbljVIslfsqs/NF+AgKF1NnclKbFsY5dK7azhhRZQl2IXwt9nfBX8Z5CgszVL9Hj/RrFJB1yYKzZixOmIx0J9zC77e5fqyL0v2AAi4dWN80w7q6QVWBfQ6kjrQhXQuRdbBsEcpPAGAdhuKey52BePwK634Y6f/Hu8waWFf/oVcRsnefED30wlzY61uD6fnpEzC8Cbr0fIMFOhPlf6V+2oE8veNUk9L9AwxaDTPrpsxK1FBcXax99sBg2qGoQMG7y7npgK+5aaK+baoO5R1ZM/PQSfKBibyI9RfuQlooszxzg74ZTeEl8GMM6n7XhaVwAKjBUOZ0C2DfIfE7yuN6fS5+iaQmaXMcd33jptUXJk+sy8aIqm1mS",
+    "name": "VRChatStreamingEffector-0.2.18.exe",
+    "size": 64462633,
+    "sha256": "ec0eb53db6209127bd72ed75bd53a90c4090f4b09600d4e7bbe4234ed2ac3bee",
+    "signature": "q7XCij2XMkZNL4wqqdcVfrC983v9fBx0qFAthmNLTRmSJ0Q7NYUtO25/luHqSriRQjT+oczfLiMfF9oyzDJVgpT0rJzNPvOz51hxcLBkp0djLDTxzM9xk5RX9gBckIQijKQDoWz6J2lSWgmSNpTS4RbhFyTsApDi0siIDkclEVdS8QrX9NoyNHBP3CbvnhDB6do0nfZK/IpJQCaNO+cNKFFdZKnRELUNL1soVl3DDpa4s0+F2Lax46387lbBuIcAJ1zKZXdvz4Z/jVqHwZQBK7QOVNyn+kvlazJYgux35M+TpZxpOXBZidY9BHAU2O3eMnaHLSbns0lZy6xA03pxvKs1t8n5f7n7hpSIgHkk0fbXd3D3RmEl4huOuwzZZc6iguBtfmyBMwhUK+Xp4LVv4rmIBDWvmnRE6zyq3pttL8q0YtTfSrRn1CSSadXhkMNlzSkD81+eqedRRJeDbCirmrdNJyVN5JyTe3RUyeCNyB6OdEmwdHHgyZboUoIM04/n",
     "key_id": "2026a"
   }
 }
